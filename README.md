@@ -27,8 +27,9 @@ python3 -m http.server 8080
 # 然后打开 http://localhost:8080
 ```
 
-> 从 git 克隆下来的仓库里**没有** `ffmpeg-core.wasm`（30 MB，超过仓库体积限制）。
-> 用这种方式运行前，请先把 Release 附件里的 `ffmpeg-core.wasm` 放回 `ffmpeg-core/` 目录。
+> **克隆后缺两个文件**（都超过网页上传上限，在 [Releases](https://github.com/pnmmi/Media-converter/releases/latest) 的 zip 里）：
+> `index-standalone.html`（41 MB，双击版用）和 `ffmpeg-core/ffmpeg-core.wasm`（31 MB，HTTP 版必需）。
+> 补法：下载发行包 → 解压 → HTML 放仓库根目录，`.wasm` 放进 `ffmpeg-core/`（已被 `.gitignore` 忽略，不会误提交）。
 
 ## 文件说明
 
