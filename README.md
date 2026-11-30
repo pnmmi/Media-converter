@@ -16,6 +16,7 @@
 
 1. 到 [Releases](https://github.com/pnmmi/Media-converter/releases/latest) 下载 `Media-converter-1.0.0.zip`
 2. 解压，双击里面的 `index-standalone.html`
+> 独立版把 FFmpeg WASM 内嵌进了 HTML（解压后约 42 MB），所以不依赖 `ffmpeg-core/` 目录。
 
 ### 方式二：HTTP 服务
 
