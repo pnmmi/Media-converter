@@ -1,0 +1,8 @@
+# 超过 25MB 的发行文件：作为 Release 附件分发，不进 git
+/index-standalone.html
+/ffmpeg-core/ffmpeg-core.wasm
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+*.log
