@@ -14,7 +14,8 @@
 
 ### 方式一：双击打开
 
-下载 `index-standalone.html`（体积较大约 42MB，FFmpeg WASM 已内嵌），双击即可在浏览器中使用。
+1. 到 [Releases](https://github.com/pnmmi/Media-converter/releases/latest) 下载 `Media-converter-1.0.0.zip`
+2. 解压，双击里面的 `index-standalone.html`
 
 ### 方式二：HTTP 服务
 
